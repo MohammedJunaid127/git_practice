@@ -4,3 +4,4 @@ git status
 git add .
 git commit
 git pushgit remote add origin https://github.com/MohammedJunaid127/git_practice.git
+git checkout -b "new-branch-name"
