@@ -3,4 +3,4 @@ git clone
 git status
 git add .
 git commit
-git push
+git pushgit remote add origin https://github.com/MohammedJunaid127/git_practice.git
